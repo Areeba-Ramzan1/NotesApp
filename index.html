@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main">
+        <h1><img src="note-icon.png" alt="">Notes</h1>
+        <button class="btn"><img src="create-icon.png" alt="">Create</button>
+        <div class="notes-container"></div>
+    </div>
+    <!-- Welcome Popup -->
+    <div class="popup" id="welcome-popup">
+        <div class="popup-content">
+            <h3>Assalam-o-Alaikum! Welcome to Notes App!</h3>
+            <p>Start creating your notes now!</p>
+            <button onclick="closeWelcomePopup()">Get Started</button>
+        </div>
+    </div>
+
+    <!-- Confirmation Popup -->
+    <div class="popup" id="confirm-popup">
+        <div class="popup-content">
+            <p id="confirm-message"></p>
+            <button class="confirm" id="confirm-action">Yes</button>
+            <button class="cancel" onclick="closeConfirmPopup()">Cancel</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

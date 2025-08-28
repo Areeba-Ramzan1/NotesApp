@@ -1,0 +1,135 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+}
+.main {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(to top, #fbc2eb 0%, #a6c1ee 100%);;
+    color: white;
+    padding-top: 4%;
+    padding-left: 10%;
+}
+.main h1{
+    display: flex;
+    align-items: center;
+    font-size: 3rem;
+    font-weight: 600;
+}
+.main h1 img{
+    width: 4rem;
+}
+.btn img{
+    width: 2.5rem;
+    margin-right: 0.5rem;
+}
+.main button{
+    display: flex;
+    align-items: center;
+    background:linear-gradient(to right, #b8cbb8 0%, #b8cbb8 0%, #b465da 0%, #cf6cc9 33%, #ed2478 66%, #ee609c 100%);;
+    outline: none;
+    border: none;
+    color: white;
+    border-radius: 1rem;
+    padding: 0.5rem;
+    margin: 1rem 0;
+    font-size: 1.5rem;
+    cursor: pointer;
+    width: 10rem;
+}
+.input-box{
+    position: relative;
+    width: calc(100% - 40px);
+    max-width: 30rem;
+    min-height: 10rem;
+    outline: none;
+    border-radius: 1rem;
+    background: #ffffff;
+    color: black;
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+.input-box img{
+    width: 2.5rem;
+    position: absolute;
+    bottom: 1rem;
+    right: 0.5rem;
+    cursor: pointer;
+}
+.popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.popup-content {
+    background: white;
+    color: black;
+    padding: 2rem;
+    border-radius: 1rem;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    width: 90%;
+    max-width: 25rem;
+}
+
+.popup-content h3 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+.popup-content p {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+}
+
+.popup-content button {
+    padding: 0.8rem 1.5rem;
+    margin: 0.5rem;
+    border: none;
+    border-radius: 0.5rem;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.popup-content .confirm {
+    background-color: #28a745;
+    color: white;
+}
+
+.popup-content .cancel {
+    background-color: #dc3545;
+    color: white;
+}
+
+/* Welcome Popup Style */
+#welcome-popup .popup-content {
+    background: linear-gradient(to right, #a6c1ee, #fbc2eb);
+    color: white;
+}
+
+#welcome-popup h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+#welcome-popup p {
+    font-size: 1.3rem;
+    margin-bottom: 1.5rem;
+}
+
+#welcome-popup button {
+    background-color: #6a11cb;
+    background-image: linear-gradient(315deg, #6a11cb 0%, #2575fc 74%);
+    color: white;
+}
